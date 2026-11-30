@@ -41,9 +41,9 @@ checksum = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
 
 [[package]]
 name = "cartouche"
-version = "0.3.1"
+version = "0.3.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b6453921916fe0869bfd0146e68a3031f6ad21cb43611963454921a44f326476"
+checksum = "f2a89cf6989127b0ca170ec53dfbca9bebf394d06bf49e47548d08439f92e8e2"
 dependencies = [
  "display-types",
 ]
@@ -56,9 +56,9 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 
 [[package]]
 name = "concordance"
-version = "0.3.0"
+version = "0.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "786d5a367e29596e7a56f7eba48c4c8b106186a605b7e3365c54c3b153cecf5c"
+checksum = "bfb9aaf5b841907b93b6bfce8b3d9aafcd417384749e1f6964e2492d86d0ab61"
 dependencies = [
  "bitflags 2.13.2",
  "display-types",
@@ -67,9 +67,9 @@ dependencies = [
 
 [[package]]
 name = "culvert"
-version = "0.4.1"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20d9a3179daaf798a93f6023bdbf5f6361f529cb711534b0b7b256fdf80c835e"
+checksum = "8922fc50ead1911d02388645c73d22c87d85057844b09f288910d91b804afba5"
 dependencies = [
  "display-types",
  "hdmi-hal",
@@ -78,9 +78,9 @@ dependencies = [
 
 [[package]]
 name = "culvert-async"
-version = "0.4.1"
+version = "0.4.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65c181efcb8328d5e2234a11090c45310d053b61cfc13a31449bb19e96f7da53"
+checksum = "a9f0769b987a6f203acf0da9f7e9c05fce410e5437fdb140d6c28ac28ece7654"
 dependencies = [
  "culvert",
  "hdmi-hal-async",
@@ -89,27 +89,27 @@ dependencies = [
 
 [[package]]
 name = "display-types"
-version = "0.5.1"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c2a14d4076790bab27f37a48c0e8fb29993ec8254effcb930b9dab9df29040e2"
+checksum = "12c013a8c3b1c5f04e67fbfdd292844ffaf7904335942a173bd333cb9843c620"
 dependencies = [
  "bitflags 2.13.2",
 ]
 
 [[package]]
 name = "hdmi-hal"
-version = "0.7.0"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4f6f586de7562829805e036c9d35d5ccc67949933c6112240c03fbb6e30e0f09"
+checksum = "1bf891d591d41dbdfeb170ac3e0019a32ef6a8e1afa6ad09c2c1d766ceaa4866"
 dependencies = [
  "display-types",
 ]
 
 [[package]]
 name = "hdmi-hal-async"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "223a44cef55d956a2d7b333dbd30734b2571a1aea884e6fe6b99780f41eb8017"
+checksum = "3104a428066432a9e54264f551bf08146d2c5d316f513e3b901ed21345fc47b5"
 dependencies = [
  "display-types",
  "hdmi-hal",
@@ -117,9 +117,9 @@ dependencies = [
 
 [[package]]
 name = "hdmi-hal-i2c-dev"
-version = "0.5.0"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d3557086105b27df40eaf011d6002d9c1ee9f8f7c098bfba670a9dfe6b456381"
+checksum = "1b40ae57c76d9ebb3e526527d35ba4f9ebf96c6675356cf15e0828e9e43c3a57"
 dependencies = [
  "display-types",
  "hdmi-hal",
@@ -159,9 +159,9 @@ dependencies = [
 
 [[package]]
 name = "piaf"
-version = "0.7.0"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ae048a4e0bd9de5acc06d4c5ed23685dfa788ee470731ef82ca248fc41557f6"
+checksum = "c4fb8bad95a555a97769ca0b4a88f1c265543f5f30b2f507be02fe224e748de1"
 dependencies = [
  "bitflags 2.13.2",
  "display-types",
@@ -170,9 +170,9 @@ dependencies = [
 
 [[package]]
 name = "plumbob"
-version = "0.5.0"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "07cef20b7ce22a0cf4e8c0dda920f1a189c6d9ab78dc3a4a69d60223d1525525"
+checksum = "91666c5ce65d576843535d2d8a1d2fd15cc083ea12efbf09d7545cce7a4f51c5"
 dependencies = [
  "display-types",
  "hdmi-hal",
@@ -180,9 +180,9 @@ dependencies = [
 
 [[package]]
 name = "plumbob-async"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dd573d3968f88edeb72646874efda086ec8f807764bec4e9a893e714c42e0773"
+checksum = "b671bd671d6d32c9292ce52bf6679bc053dd930c723d476932647b2065129714"
 dependencies = [
  "display-types",
  "hdmi-hal-async",
@@ -209,9 +209,9 @@ dependencies = [
 
 [[package]]
 name = "spiritlevel"
-version = "0.2.0"
+version = "0.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1db06de72cf12a44a71d658ded35448c86f6301979ac7a11d721b0c0b00ededb"
+checksum = "fb139370a4a4dd33cad09ab711659e2f8c0eefea257f6b24ce8fff246e452440"
 dependencies = [
  "culvert",
  "display-types",

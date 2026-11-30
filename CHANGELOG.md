@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Breaking changes
+
+- **Requires display-types 0.6, piaf 0.8, concordance 0.4 and hdmi-hal-i2c-dev 0.6**, each
+  a breaking release: display-types' `VideoMode` describes interlaced modes by their frame
+  height and field rate (its `scan` replaces `interlaced`), and piaf and concordance follow
+  it; hdmi-hal-i2c-dev accepts piaf 0.8. Each crate's changelog says what changed.
+
+### Changed
+
+- **Requires the releases of the other crates that accept display-types 0.6**: cartouche
+  0.3.2, culvert 0.4.2, plumbob 0.5.1, plumbob-async 0.4.1, spiritlevel 0.2.1, hdmi-hal
+  0.7.1 and hdmi-hal-async 0.4.1, so every enabled crate shares one display-types.
+- **The README and crate documentation show `ashlar` 0.5** and piaf 0.8 in their examples.
+
 ## [0.4.1] - 2026-11-25
 
 ### Added
