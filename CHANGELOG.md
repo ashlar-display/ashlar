@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-30
+
 ### Breaking changes
 
 - **Requires display-types 0.6, piaf 0.8, concordance 0.4 and hdmi-hal-i2c-dev 0.6**, each
