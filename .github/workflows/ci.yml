@@ -8,6 +8,8 @@ on:
   # their runs would be held for approval and end as action_required/failure.
   pull_request:
     branches: [develop]
+  # publish.yml runs these jobs on the release tag.
+  workflow_call:
 
 # Read-only: no job here writes to the repository.
 permissions:
