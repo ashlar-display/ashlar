@@ -7,6 +7,33 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-21
+
+### Breaking changes
+
+- **Requires the latest release of every crate**: display-types 0.8.1, piaf 0.11,
+  concordance 0.5, cartouche 0.4, culvert 0.5, culvert-async 0.5, plumbob 0.6, plumbob-async
+  0.5, spiritlevel 0.3, spiritlevel-async 0.2, hdmi-hal 0.8, hdmi-hal-async 0.5 and
+  hdmi-hal-i2c-dev 0.7, each a breaking release. They share one display-types again, so the
+  types one crate passes to another (the FRL rate concordance chooses and plumbob trains to,
+  for one) are the same type. Each crate's changelog says what changed.
+
+### Changed
+
+- **The README and crate documentation show `ashlar` 0.6** and piaf 0.11 in their examples.
+
+### Internal
+
+- Release Tag and Publish use the shared workflows from `ashlar-display/.github`. Release
+  Tag waits for CI; publish runs `ci.yml` itself on the release tag and refuses
+  a git dependency. Releases verify with `gh attestation verify` as before.
+- **Release Prep calls the shared workflow in `ashlar-display/.github`** (pinned to v1.0.0),
+  which the crates keep in one place. Besides `cargo semver-checks`, it finds breaking changes
+  that the check cannot see: a public dependency whose requirement no longer accepts a release
+  the last one accepted, and a `### Breaking changes` heading under `[Unreleased]`; either one
+  makes the release at least minor. A requested minor bump is no longer refused for a breaking
+  change, and the checkout keeps no git credentials while the crate builds.
+
 ## [0.5.0] - 2026-11-30
 
 ### Breaking changes
