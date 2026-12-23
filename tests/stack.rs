@@ -1,10 +1,11 @@
-//! The crates `ashlar` re-exports fit together: an EDID parsed by piaf, negotiated by
-//! concordance and the chosen FRL rate trained by plumbob over culvert's client, each type
-//! passed straight from one crate to the next.
+//! piaf, concordance, culvert and plumbob fit together: an EDID parsed by piaf, negotiated
+//! by concordance and the chosen FRL rate trained by plumbob over culvert's client, each
+//! type passed straight from one crate to the next.
 //!
-//! A release of one crate that no longer fits another fails to compile here. What each step
-//! does is tested in that crate. The sink is maquette's simulated one, and the EDID is
-//! written out as raw bytes.
+//! A change to one of these four that the others do not follow fails here. The other crates
+//! are not used; CI checks that the build holds one version of each. What each step does is
+//! tested in that crate. The sink is maquette's simulated one, and the EDID is written out
+//! as raw bytes.
 
 #![cfg(all(
     feature = "piaf",

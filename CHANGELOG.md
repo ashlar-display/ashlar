@@ -23,7 +23,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Mutation testing (cargo-mutants) runs the shared workflow in `ashlar-display/.github`: on
   pull requests for the changed lines, weekly in full.
 - A test takes an EDID through piaf, concordance, culvert and plumbob against maquette's
-  simulated sink, so that releases which no longer fit together fail to build here.
+  simulated sink, so that a change to one of the four that the others do not follow fails
+  here.
+- CI fails if the build holds two versions of a stack crate.
 
 ## [0.6.0] - 2026-12-21
 
