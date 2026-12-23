@@ -14,7 +14,7 @@ pulls in exactly the layers you need:
 
 ```toml
 [dependencies]
-ashlar = { version = "0.6", features = ["piaf", "concordance"] }
+ashlar = { version = "0.7", features = ["piaf", "concordance"] }
 ```
 
 Each crate is then reachable under its own name, `ashlar::piaf`, `ashlar::concordance` and
