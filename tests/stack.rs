@@ -103,7 +103,8 @@ fn a_parsed_sink_is_negotiated_and_trained() {
         "4K120 needs FRL"
     );
 
-    // plumbob over culvert, against the sink the EDID describes.
+    // plumbob over culvert, against a simulated sink given the EDID's maximum FRL rate by
+    // hand. The rate trained is concordance's, which may be below that maximum.
     let config = SinkConfig::new().with_max_frl_rate(Some(HdmiForumFrl::Rate12Gbps4Lanes));
     let bench: Bench = Bench::new(config, &edid).unwrap();
     let mut trainer = FrlTrainer::new(
