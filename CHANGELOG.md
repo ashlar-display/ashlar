@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-23
+
 ### Breaking changes
 
 - **Requires culvert 0.6, culvert-async 0.6, plumbob 0.7, plumbob-async 0.6, spiritlevel 0.4
