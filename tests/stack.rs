@@ -8,9 +8,12 @@
 //! as raw bytes.
 
 #![cfg(all(
+    feature = "alloc",
+    feature = "display-types",
     feature = "piaf",
     feature = "concordance",
     feature = "culvert",
+    feature = "hdmi-hal",
     feature = "plumbob"
 ))]
 
