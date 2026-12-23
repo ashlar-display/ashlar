@@ -9,7 +9,7 @@
 //!
 //! ```toml
 //! [dependencies]
-//! ashlar = { version = "0.6", features = ["piaf", "concordance"] }
+//! ashlar = { version = "0.7", features = ["piaf", "concordance"] }
 //! ```
 //!
 //! | Feature | Crate | Layer |
