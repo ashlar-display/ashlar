@@ -28,7 +28,7 @@ from 0.11.0).
 | `display-types` | [display-types](https://crates.io/crates/display-types) | Shared display capability vocabulary |
 | `piaf` | [piaf](https://crates.io/crates/piaf) | EDID and DisplayID parsing |
 | `concordance` | [concordance](https://crates.io/crates/concordance) | HDMI 2.1 mode negotiation |
-| `cartouche` | [cartouche](https://crates.io/crates/cartouche) | InfoFrame encoding and decoding |
+| `cartouche` | [cartouche](https://crates.io/crates/cartouche) | InfoFrame and data island packet encoding and decoding |
 | `culvert` | [culvert](https://crates.io/crates/culvert) | Typed SCDC register access |
 | `culvert-async` | [culvert-async](https://crates.io/crates/culvert-async) | Async companion to culvert |
 | `plumbob` | [plumbob](https://crates.io/crates/plumbob) | FRL link training |

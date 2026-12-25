@@ -42,9 +42,9 @@ checksum = "1fd0f2584146f6f2ef48085050886acf353beff7305ebd1ae69500e27c67f64b"
 
 [[package]]
 name = "cartouche"
-version = "0.4.0"
+version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "60c441820f3ab2d6e2ecdc7065c711c5228665ce1d3ef00cf7554002ff213e29"
+checksum = "525a1387e189039055a961a45312c7bde63b28c4c8f962573b33ce9917233d78"
 dependencies = [
  "display-types",
 ]
