@@ -9,10 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Breaking changes
 
-- **Requires culvert 0.6, culvert-async 0.6, plumbob 0.7, plumbob-async 0.6, spiritlevel 0.4
-  and spiritlevel-async 0.3** (the requirements were `0.5`, `0.5`, `0.6`, `0.5`, `0.3` and
-  `0.2`), each a breaking release. The other crates are unchanged. Each crate's changelog
-  says what changed.
+- **Requires cartouche 0.5, culvert 0.6, culvert-async 0.6, plumbob 0.7, plumbob-async 0.6,
+  spiritlevel 0.4 and spiritlevel-async 0.3** (the requirements were `0.4`, `0.5`, `0.5`,
+  `0.6`, `0.5`, `0.3` and `0.2`), each a breaking release. The other crates are unchanged.
+  Each crate's changelog says what changed.
 
 ### Changed
 

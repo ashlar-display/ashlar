@@ -17,7 +17,7 @@
 //! | `display-types` | [`display_types`] | Shared display capability vocabulary |
 //! | `piaf` | [`piaf`] | EDID and DisplayID parsing |
 //! | `concordance` | [`concordance`] | HDMI 2.1 mode negotiation |
-//! | `cartouche` | [`cartouche`] | InfoFrame encoding and decoding |
+//! | `cartouche` | [`cartouche`] | InfoFrame and data island packet encoding and decoding |
 //! | `culvert` | [`culvert`] | Typed SCDC register access |
 //! | `culvert-async` | [`culvert_async`] | Async companion to culvert |
 //! | `plumbob` | [`plumbob`] | FRL link training |
