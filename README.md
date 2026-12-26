@@ -18,8 +18,8 @@ ashlar = { version = "0.7", features = ["piaf", "concordance"] }
 ```
 
 Each crate is then reachable under its own name, `ashlar::piaf`, `ashlar::concordance` and
-so on, in the version range this release of `ashlar` requires (for example any piaf 0.11.x
-from 0.11.0).
+so on, in the version range this release of `ashlar` requires (for example any piaf 0.12.x
+from 0.12.0).
 
 ## Features
 
@@ -59,7 +59,7 @@ target.
 - **Code of its own** — `ashlar` adds nothing to the crates it re-exports; each crate's own
   documentation describes it.
 - **Choosing versions per crate** — a release of `ashlar` requires one semver-compatible
-  series of each crate (piaf 0.11.x, say). To combine others, depend on the crates
+  series of each crate (piaf 0.12.x, say). To combine others, depend on the crates
   directly.
 
 ## Documentation
