@@ -9,9 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Breaking changes
 
-- **Requires cartouche 0.5, culvert 0.6, culvert-async 0.6, plumbob 0.7, plumbob-async 0.6,
-  spiritlevel 0.4 and spiritlevel-async 0.3** (the requirements were `0.4`, `0.5`, `0.5`,
-  `0.6`, `0.5`, `0.3` and `0.2`), each a breaking release. The other crates are unchanged.
+- **Requires piaf 0.12, concordance 0.6, cartouche 0.5, culvert 0.6, culvert-async 0.6,
+  plumbob 0.7, plumbob-async 0.6, spiritlevel 0.4, spiritlevel-async 0.3 and
+  hdmi-hal-i2c-dev 0.8** (the requirements were `0.11`, `0.5`, `0.4`, `0.5`, `0.5`, `0.6`,
+  `0.5`, `0.3`, `0.2` and `0.7`), each a breaking release. The other crates are unchanged.
   Each crate's changelog says what changed.
 
 ### Changed
