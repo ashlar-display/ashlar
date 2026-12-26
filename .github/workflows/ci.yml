@@ -55,6 +55,18 @@ jobs:
             exit 1
           fi
 
+      # A requirement left behind after a release wave still resolves, as a second copy of
+      # a stack crate, and the types of the two copies do not mix. Name a new crate here.
+      - name: One version of each stack crate
+        run: |
+          duplicates=$(cargo tree --locked --all-features -e normal,dev --duplicates --depth 0 --prefix none)
+          stack='display-types|piaf|concordance|cartouche|culvert(-async)?|plumbob(-async)?'
+          stack="$stack|spiritlevel(-async)?|hdmi-hal(-async|-i2c-dev)?|maquette"
+          if grep -E "^($stack) v" <<<"$duplicates"; then
+            echo "::error::more than one version of the stack crates above"
+            exit 1
+          fi
+
       - name: Format check
         run: cargo fmt --check
 

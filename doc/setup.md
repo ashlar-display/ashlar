@@ -59,3 +59,21 @@ cargo msrv verify --target thumbv7em-none-eabi \
   -- cargo build --locked --no-default-features --target thumbv7em-none-eabi \
   --features display-types,piaf,concordance,cartouche,culvert,culvert-async,plumbob,plumbob-async,spiritlevel,hdmi-hal,hdmi-hal-async
 ```
+
+## Mutation testing
+
+```sh
+cargo install cargo-mutants --locked
+cargo mutants --all-features
+```
+
+The results go to `mutants.out/`.
+
+Coverage shows which lines the tests run; mutation testing shows whether they would notice
+those lines being wrong. [`cargo-mutants`](https://mutants.rs) makes one small change at a
+time and runs the tests again: a change no test fails on is a missed mutant.
+
+On a pull request CI tests the mutants in the changed lines and fails on a miss. Weekly, and
+by hand, it tests all of them and keeps the misses in one issue labelled `mutants`. A mutant
+that no test can catch is excluded in `.cargo/mutants.toml`, with the reason, and listed in
+`.cargo/mutants-excluded.txt`.

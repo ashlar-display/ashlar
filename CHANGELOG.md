@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-26
+
+### Breaking changes
+
+- **Requires piaf 0.12, concordance 0.6, cartouche 0.5, culvert 0.6, culvert-async 0.6,
+  plumbob 0.7, plumbob-async 0.6, spiritlevel 0.4, spiritlevel-async 0.3 and
+  hdmi-hal-i2c-dev 0.8** (the requirements were `0.11`, `0.5`, `0.4`, `0.5`, `0.5`, `0.6`,
+  `0.5`, `0.3`, `0.2` and `0.7`), each a breaking release. The other crates are unchanged.
+  Each crate's changelog says what changed.
+
+### Changed
+
+- **The README and crate documentation show `ashlar` 0.7** in their examples.
+
+### Internal
+
+- Mutation testing (cargo-mutants) runs the shared workflow in `ashlar-display/.github`: on
+  pull requests for the changed lines, weekly in full.
+- A test takes an EDID through piaf, concordance, culvert and plumbob against maquette's
+  simulated sink, so that a change to one of the four that the others do not follow fails
+  here.
+- CI fails if the build holds two versions of a stack crate.
+
 ## [0.6.0] - 2026-12-21
 
 ### Breaking changes

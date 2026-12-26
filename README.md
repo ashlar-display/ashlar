@@ -14,12 +14,12 @@ pulls in exactly the layers you need:
 
 ```toml
 [dependencies]
-ashlar = { version = "0.6", features = ["piaf", "concordance"] }
+ashlar = { version = "0.7", features = ["piaf", "concordance"] }
 ```
 
 Each crate is then reachable under its own name, `ashlar::piaf`, `ashlar::concordance` and
-so on, in the version range this release of `ashlar` requires (for example any piaf 0.11.x
-from 0.11.0).
+so on, in the version range this release of `ashlar` requires (for example any piaf 0.12.x
+from 0.12.0).
 
 ## Features
 
@@ -28,7 +28,7 @@ from 0.11.0).
 | `display-types` | [display-types](https://crates.io/crates/display-types) | Shared display capability vocabulary |
 | `piaf` | [piaf](https://crates.io/crates/piaf) | EDID and DisplayID parsing |
 | `concordance` | [concordance](https://crates.io/crates/concordance) | HDMI 2.1 mode negotiation |
-| `cartouche` | [cartouche](https://crates.io/crates/cartouche) | InfoFrame encoding and decoding |
+| `cartouche` | [cartouche](https://crates.io/crates/cartouche) | InfoFrame and data island packet encoding and decoding |
 | `culvert` | [culvert](https://crates.io/crates/culvert) | Typed SCDC register access |
 | `culvert-async` | [culvert-async](https://crates.io/crates/culvert-async) | Async companion to culvert |
 | `plumbob` | [plumbob](https://crates.io/crates/plumbob) | FRL link training |
@@ -59,7 +59,7 @@ target.
 - **Code of its own** — `ashlar` adds nothing to the crates it re-exports; each crate's own
   documentation describes it.
 - **Choosing versions per crate** — a release of `ashlar` requires one semver-compatible
-  series of each crate (piaf 0.11.x, say). To combine others, depend on the crates
+  series of each crate (piaf 0.12.x, say). To combine others, depend on the crates
   directly.
 
 ## Documentation

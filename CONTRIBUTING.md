@@ -41,9 +41,9 @@ self-contained fixes a PR on its own is fine.
 - Write commit messages in the imperative mood ("Add support for …", not "Added …").
 - Keep commits logically atomic. A PR that touches three unrelated things should be three
   commits (or three PRs).
-- CI must be green before a PR can merge: fmt, clippy with every feature and with none,
-  docs, the tests, each feature on its own, the bare-metal `no_std` build, and the same
-  tests and build on the MSRV (Rust 1.85).
+- CI must be green before a PR can merge: one version of each stack crate, fmt, clippy with
+  every feature and with none, docs, the tests, each feature on its own, the bare-metal
+  `no_std` build, and the same tests and build on the MSRV (Rust 1.85).
 
 ## Publishing and upstream dependencies
 
